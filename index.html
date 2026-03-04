@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Balloon Pop Arcade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- UI Overlay for Game Stats -->
+    <div id="game-ui" class="glass-panel hidden">
+        <div class="stat-box">
+            <span class="label">Score</span>
+            <span id="score" class="value">0</span>
+        </div>
+        <div class="stat-box">
+            <span class="label">Time</span>
+            <span id="time" class="value">60</span>
+        </div>
+        <div class="stat-box">
+            <span class="label">Lives</span>
+            <span id="lives" class="value">3</span>
+        </div>
+    </div>
+
+    <!-- Main Game Container -->
+    <main id="game-container">
+        <!-- Balloons will be injected here by JS -->
+    </main>
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="overlay active glass-panel-large">
+        <div class="logo-container">
+            <h1 class="logo-text">
+                <span class="color-1">B</span>
+                <span class="color-2">A</span>
+                <span class="color-3">L</span>
+                <span class="color-4">L</span>
+                <span class="color-5">O</span>
+                <span class="color-6">O</span>
+                <span class="color-7">N</span>
+                <br>
+                <span class="pop-text">POP!</span>
+            </h1>
+        </div>
+        <p class="subtitle">Pop the balloons before they escape!</p>
+        <button id="start-btn" class="primary-btn">Play Now</button>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="game-over-screen" class="overlay hidden glass-panel-large">
+        <h2 class="game-over-title">Time's Up!</h2>
+        <div class="final-score-container">
+            <p>Final Score</p>
+            <h3 id="final-score">0</h3>
+        </div>
+        <button id="restart-btn" class="primary-btn">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
